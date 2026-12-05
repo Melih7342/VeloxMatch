@@ -1,0 +1,8 @@
+id,name,dob,country,identifier,entity_type
+Q-001,"Petrov, Ivan",1975-04-12,RU,,person
+Q-002,"Juergen Mueller",1968-09-21,DE,,person
+Q-003,"Nordic Energy Trading Ltd.", ,CH,,organization
+Q-004,"Counterparty Shell Co", , ,NORDCHZZXXX,organization
+Q-005,"Ivan Petrov",1998-01-01,US,,person
+Q-006,"Clara Greenwood",1990-06-15,GB,,person
+Q-007,"Jose Garcia Nunez",1981-02-02,VE,,person

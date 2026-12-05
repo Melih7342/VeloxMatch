@@ -1,0 +1,11 @@
+[package]
+name = "velox-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+unicode-normalization.workspace = true
+rapidfuzz.workspace = true
+rustc-hash.workspace = true

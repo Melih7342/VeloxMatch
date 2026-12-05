@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export generationDate="2026-01-15T00:00:00Z">
+  <sanctionEntity logicalId="1001" euReferenceNumber="EU.1001.10">
+    <subjectType code="person"/>
+    <nameAlias wholeName="Ivan Petrov"/>
+    <nameAlias wholeName="Petrov, Ivan Sergeevich"/>
+    <birthdate birthdate="1975-04-12"/>
+    <citizenship countryIso2Code="RU"/>
+    <identification identificationTypeCode="passport" number="RU-778899"/>
+  </sanctionEntity>
+  <sanctionEntity logicalId="1002" euReferenceNumber="EU.1002.20">
+    <subjectType code="person"/>
+    <nameAlias wholeName="Jürgen Müller"/>
+    <nameAlias firstName="Juergen" lastName="Mueller"/>
+    <birthdate birthdate="1968-09-21"/>
+    <citizenship countryIso2Code="DE"/>
+    <identification identificationTypeCode="tax_id" number="DE-554433"/>
+  </sanctionEntity>
+  <sanctionEntity logicalId="1003" euReferenceNumber="EU.1003.30">
+    <subjectType code="enterprise"/>
+    <nameAlias wholeName="Nordic Energy Trading GmbH"/>
+    <nameAlias wholeName="Nordic Energy S.A."/>
+    <address countryIso2Code="CH"/>
+    <identification identificationTypeCode="bic" number="NORDCHZZXXX"/>
+  </sanctionEntity>
+  <sanctionEntity logicalId="1004" euReferenceNumber="EU.1004.40">
+    <subjectType code="enterprise"/>
+    <nameAlias wholeName="Milano Tessuti S.r.l."/>
+    <address countryIso2Code="IT"/>
+    <identification identificationTypeCode="bic" number="MILAITMM001"/>
+  </sanctionEntity>
+  <sanctionEntity logicalId="1005" euReferenceNumber="EU.1005.50">
+    <subjectType code="person"/>
+    <nameAlias wholeName="José García-Núñez"/>
+    <birthdate year="1981"/>
+    <citizenship countryIso2Code="VE"/>
+    <identification identificationTypeCode="passport" number="VE-332211"/>
+  </sanctionEntity>
+</export>

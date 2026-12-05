@@ -1,0 +1,7 @@
+Entity_LogicalId;Entity_EU_ReferenceNumber;Entity_SubjectType;NameAlias_WholeName;BirthDate_BirthDate;Citizenship_CountryIso2Code;Identification_TypeCode;Identification_Number
+1001;EU.1001.10;person;Ivan Petrov;1975-04-12;RU;passport;RU-778899
+1001;EU.1001.10;person;Petrov, Ivan Sergeevich;;;;
+1002;EU.1002.20;person;Jürgen Müller;1968-09-21;DE;tax_id;DE-554433
+1003;EU.1003.30;enterprise;Nordic Energy Trading GmbH;;CH;bic;NORDCHZZXXX
+1004;EU.1004.40;enterprise;Rotterdam Logistics B.V.;;NL;bic;ROTLNL2A
+1005;EU.1005.50;person;José García-Núñez;1981-01-01;VE;passport;VE-332211
